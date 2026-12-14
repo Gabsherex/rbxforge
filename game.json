@@ -1,0 +1,177 @@
+{
+ "name": "Obby Demo",
+ "lighting": {
+  "time": 14,
+  "brightness": 2
+ },
+ "spawn": [
+  0,
+  2,
+  0
+ ],
+ "parts": [
+  {
+   "name": "Start",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "size": [
+    24,
+    1,
+    24
+   ],
+   "color": "green",
+   "material": "Grass",
+   "path": true
+  },
+  {
+   "name": "Lava",
+   "pos": [
+    0,
+    -12,
+    60
+   ],
+   "size": [
+    120,
+    1,
+    160
+   ],
+   "color": "orange",
+   "material": "Neon",
+   "kill": true
+  },
+  {
+   "name": "Step",
+   "pos": [
+    0,
+    0,
+    18
+   ],
+   "size": [
+    8,
+    1,
+    8
+   ],
+   "color": "blue",
+   "path": true,
+   "repeat": {
+    "count": 4,
+    "offset": [
+     0,
+     1,
+     10
+    ]
+   }
+  },
+  {
+   "name": "Ride",
+   "pos": [
+    0,
+    4,
+    58
+   ],
+   "size": [
+    10,
+    1,
+    10
+   ],
+   "color": "purple",
+   "path": true,
+   "mover": {
+    "to": [
+     0,
+     4,
+     74
+    ],
+    "time": 3
+   }
+  },
+  {
+   "name": "Check",
+   "pos": [
+    0,
+    4,
+    90
+   ],
+   "size": [
+    12,
+    1,
+    12
+   ],
+   "color": "yellow",
+   "checkpoint": true,
+   "path": true
+  },
+  {
+   "name": "Coin",
+   "pos": [
+    0,
+    7,
+    90
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "shape": "Ball",
+   "color": "yellow",
+   "material": "Neon",
+   "coin": 5,
+   "collide": false,
+   "anchored": true
+  },
+  {
+   "name": "Bridge",
+   "pos": [
+    0,
+    4,
+    104
+   ],
+   "size": [
+    12,
+    1,
+    12
+   ],
+   "color": "gray",
+   "path": true
+  },
+  {
+   "name": "Spin",
+   "pos": [
+    0,
+    5,
+    104
+   ],
+   "size": [
+    30,
+    1,
+    2
+   ],
+   "color": "red",
+   "kill": true,
+   "spinner": {
+    "speed": 90
+   }
+  },
+  {
+   "name": "Finish",
+   "pos": [
+    0,
+    4,
+    118
+   ],
+   "size": [
+    14,
+    1,
+    14
+   ],
+   "color": "lime",
+   "goal": true,
+   "path": true
+  }
+ ],
+ "scripts": []
+}
